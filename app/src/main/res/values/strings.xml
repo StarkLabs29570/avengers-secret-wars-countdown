@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Secret Wars Countdown</string>
+    <string name="widget_name">Avengers: Secret Wars</string>
+    <string name="widget_description">Minimal glassmorphism countdown to Avengers: Secret Wars (17 Dec 2027, IST).</string>
+    <string name="companion_title">Avengers: Secret Wars</string>
+    <string name="companion_subtitle">17 December 2027 · 12:00 AM IST</string>
+    <string name="btn_add_widget">Add Widget to Home Screen</string>
+    <string name="companion_instructions">Long-press your home screen, open Widgets, find Avengers: Secret Wars, and place it where you like.</string>
+    <string name="companion_refresh_note">The preview above ticks every second. On your home screen, Android limits background per-second updates to save battery—tap the widget anytime to refresh to the exact second.</string>
+    <string name="pin_widget_manual_hint">Long-press your home screen → Widgets → Avengers: Secret Wars.</string>
+    <string name="widget_description_finished">Avengers: Secret Wars countdown: The wait is over.</string>
+    <string name="widget_description_active">Avengers: Secret Wars countdown: %1$d months, %2$d days, %3$d hours, %4$d minutes, %5$d seconds remaining. Tap to refresh.</string>
+</resources>
